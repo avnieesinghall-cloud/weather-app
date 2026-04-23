@@ -1,0 +1,22 @@
+# Weather App
+
+## Description
+A responsive weather web application that fetches real-time weather data using the OpenWeather API. Users can search for any city and view temperature, weather conditions, humidity, and wind speed.
+
+## Features
+- Search weather by city name
+- Real-time API integration
+- Displays temperature, weather, humidity, and wind speed
+- Dynamic background based on weather conditions
+- Clean and responsive UI
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- OpenWeather API
+
+## Learning Outcomes
+- Worked with APIs and asynchronous JavaScript
+- Improved DOM manipulation skills
+- Built a real-world web application
